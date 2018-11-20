@@ -1,0 +1,5 @@
+Welcome to the django-app wiki!
+The first page shows two buttons one is django which generates the form using the imported django form class.The second button displays html form.
+In the templates folder the htmltemplates are placed and the static folder the static cssfiles,images are placed.
+the settings file and urls are configured accordingly.In the settings.py the template dir,and static dir were included.
+The model class is written and it is registered with admin.py.python manage.py migrate has to be applied .The superuser can be created with python manage.py createsuperuser command with credentials and can access the admin page. when the model class gets modified then migrations are to be applied.The command is python manage.py makemigrations,This generates a .py file with some label name.For sql use migrate python manage.py sqlmigrate applicationname <application label>.This creates a table
